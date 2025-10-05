@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+ml_env/
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+*.swp
+.vscode/
+
+# Data & outputs
+src/chess_engine/RL/buffer/
+src/chess_engine/RL/checkpoints/
+src/chess_engine/RL/models/
+data/matches/
+logs/
+
+# Large scratch
+*.npz
+*.pgn
+*.keras
+*.h5
+
+# Lichess & tokens
+lichess-bot/config.yml
+.env
+.env.*
